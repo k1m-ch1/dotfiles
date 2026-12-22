@@ -1,0 +1,30 @@
+{
+	"compatible_printers": [
+		"Creality Ender-3 0.4 nozzle"
+	],
+	"fan_min_speed": [
+		"60"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_settings_id": [
+		"coobean PETG"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"70"
+	],
+	"hot_plate_temp_initial_layer": [
+		"70"
+	],
+	"inherits": "Generic PETG @System",
+	"name": "coobean PETG",
+	"nozzle_temperature": [
+		"240"
+	],
+	"nozzle_temperature_initial_layer": [
+		"240"
+	],
+	"version": "2.4.0.3"
+}
