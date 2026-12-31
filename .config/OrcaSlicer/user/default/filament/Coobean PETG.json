@@ -21,10 +21,10 @@
 	"inherits": "Generic PETG @System",
 	"name": "Coobean PETG",
 	"nozzle_temperature": [
-		"245"
+		"238"
 	],
 	"nozzle_temperature_initial_layer": [
-		"245"
+		"238"
 	],
 	"nozzle_temperature_range_high": [
 		"240"

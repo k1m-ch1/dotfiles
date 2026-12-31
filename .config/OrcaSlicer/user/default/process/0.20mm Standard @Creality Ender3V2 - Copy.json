@@ -1,5 +1,6 @@
 {
 	"brim_type": "no_brim",
+	"enable_support": "1",
 	"from": "User",
 	"inherits": "0.20mm Standard @Creality Ender3V2",
 	"initial_layer_infill_speed": "25",
@@ -19,8 +20,9 @@
 	"sparse_infill_density": "5%",
 	"sparse_infill_pattern": "triangles",
 	"sparse_infill_speed": "60",
+	"support_type": "tree(manual)",
 	"top_shell_layers": "5",
 	"travel_speed": "180",
 	"version": "2.3.2.75",
-	"wall_loops": "4"
+	"wall_loops": "5"
 }
